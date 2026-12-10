@@ -18,7 +18,7 @@ export default function Home() {
         </div>
         <div className="relative mx-auto w-full max-w-[21rem] lg:max-w-none">
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-line bg-surface">
-            <Image src="/aukarapong-profile.jpg" ... fill priority quality={90} sizes="(min-width: 1024px) 28vw, 80vw" className="object-cover object-[50%_20%] brightness-90 saturate-[.82]" />
+            <Image src="/aukarapong-profile.jpg" alt="Aukarapong Jaroensong" fill priority quality={90} sizes="(min-width: 1024px) 28vw, 80vw" className="object-cover object-[50%_20%] brightness-90 saturate-[.82]" />
           </div>
           <p className="mt-3 text-center text-[11px] font-medium uppercase tracking-[0.14em] text-muted">Aukarapong Jaroensong</p>
         </div>
