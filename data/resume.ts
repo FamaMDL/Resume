@@ -6,7 +6,6 @@ export const profile = {
   phone: "+66 90 213 2750",
   phoneUrl: "tel:+66902132750",
   email: "aukarapongm@gmail.com",
-  address: "444/30 No.5 Lane 8 (SriTrang), Phangla, Sadao, Songkhla 90170",
   linkedInLabel: "linkedin.com/in/aukarapong-jaroensong",
   linkedInUrl: "https://www.linkedin.com/in/aukarapong-jaroensong",
   summary:
