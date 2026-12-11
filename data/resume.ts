@@ -6,8 +6,8 @@ export const profile = {
   phone: "+66 90 213 2750",
   phoneUrl: "tel:+66902132750",
   email: "aukarapongm@gmail.com",
-  linkedInLabel: "linkedin.com/in/aukarapong-jaroensong",
-  linkedInUrl: "https://www.linkedin.com/in/aukarapong-jaroensong",
+  linkedInLabel: "linkedin.com/in/aukarapong-jaroensong-b9649626b"
+  linkedInUrl: "https://www.linkedin.com/in/aukarapong-jaroensong-b9649626b",
   summary:
     "Telecommunications Engineering graduate with hands-on experience in telecommunications infrastructure, project coordination, network installation, and maintenance. Experienced in coordinating large-scale infrastructure projects across Thailand, including ATM equipment replacement projects covering 2,000+ sites nationwide. Skilled in subcontractor coordination, site surveys, cabling installation, fiber optic maintenance, and network configuration.",
 };
